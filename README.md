@@ -119,6 +119,43 @@ The NLU test coverage includes:
 
 The supplied project archive currently contains `tests/test_assistant.py`, which includes NLU-related checks.
 
+### 6. Dialogue State Management
+
+- **Member:** Hariharan A
+- **Module:** Dialogue State Management
+- **Main file:** `refill_assistant/state.py`
+
+**Key Functionalities**
+
+- Maintains the current dialogue context throughout multi-turn conversations.
+- Stores conversation history and tracks user interactions.
+- Maintains patient, prescription, and pharmacy information collected during the conversation.
+- Tracks fulfillment preferences, including pickup and delivery details.
+- Stores pending requests and intermediate dialogue information.
+- Preserves previously collected information when users provide additional details or corrections.
+- Supports context-aware conversation handling across multiple dialogue turns.
+- Provides structured state management for the conversation engine and dialogue policy.
+- Maintains the information required to generate refill summaries and process confirmation requests.
+
+### 7. Dialogue Policy
+
+- **Member:** Hariharan A
+- **Module:** Dialogue Policy
+- **Main file:** `refill_assistant/policy.py`
+
+**Key Functionalities**
+
+- Controls the dialogue flow and determines the assistant's next action based on the current conversation state.
+- Identifies missing mandatory information required to process prescription refill requests.
+- Determines which information should be requested from the user at each stage of the conversation.
+- Handles corrections and updates to previously collected information.
+- Manages dialogue transitions between information collection, validation, and confirmation.
+- Determines when sufficient information is available to generate a refill confirmation summary.
+- Controls confirmation handling before submitting refill requests.
+- Coordinates with the coded safety gate and domain logic to support appropriate request handling.
+- Supports review-case routing when refill requests require additional review.
+- Ensures that refill requests are not submitted without explicit user confirmation.
+  
 ## Supporting Modules
 
 | Module | File | Responsibility |
