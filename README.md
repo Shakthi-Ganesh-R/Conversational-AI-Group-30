@@ -14,7 +14,7 @@ The release decision is controlled by a coded safety gate. A neural model is not
 
 ### 1. Conversation Engine
 
-- **Member:** Shakthi Ganesh
+- **Member:** Shakthi Ganesh R
 - **Module:** Conversation Engine
 - **Main file:** `refill_assistant/engine.py`
 
@@ -31,7 +31,7 @@ The release decision is controlled by a coded safety gate. A neural model is not
 
 ### 2. Natural Language Generation (NLG)
 
-- **Member:** Shakthi Ganesh
+- **Member:** Shakthi Ganesh R
 - **Module:** Natural Language Generation
 - **Main file:** `refill_assistant/nlg.py`
 
@@ -48,7 +48,7 @@ The release decision is controlled by a coded safety gate. A neural model is not
 
 ### 3. Command-Line Interface (CLI)
 
-- **Member:** Shakthi Ganesh
+- **Member:** Shakthi Ganesh R
 - **Module:** Command-Line Interface
 - **Main file:** `refill_assistant/cli.py`
 
@@ -65,7 +65,7 @@ The release decision is controlled by a coded safety gate. A neural model is not
 
 ### 4. Web Interface
 
-- **Member:** Shakthi Ganesh
+- **Member:** Mounica M
 - **Module:** Web Interface
 - **Main file:** `refill_assistant/web.py`
 
