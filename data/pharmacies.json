@@ -1,0 +1,30 @@
+[
+  {
+    "pharmacy_id": "PH-01",
+    "name": "CityCare Pharmacy",
+    "area": "Banjara Hills",
+    "hours": "08:00-21:00",
+    "delivery": true
+  },
+  {
+    "pharmacy_id": "PH-02",
+    "name": "Riverside Pharmacy",
+    "area": "Noida Sector 18",
+    "hours": "09:00-20:00",
+    "delivery": false
+  },
+  {
+    "pharmacy_id": "PH-03",
+    "name": "GreenCross Pharmacy",
+    "area": "Indiranagar",
+    "hours": "08:00-22:00",
+    "delivery": true
+  },
+  {
+    "pharmacy_id": "PH-04",
+    "name": "MetroMed Pharmacy",
+    "area": "Park Street",
+    "hours": "10:00-19:00",
+    "delivery": false
+  }
+]

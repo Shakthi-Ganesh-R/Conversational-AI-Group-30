@@ -1,0 +1,44 @@
+[
+  {
+    "id": "GUIDE-MET-01",
+    "medication": "Metformin",
+    "title": "How to take Metformin",
+    "text": "Take metformin with meals to reduce stomach upset. If a dose is missed and the next dose is due within a few hours, skip the missed dose. Do not take two doses together."
+  },
+  {
+    "id": "GUIDE-ATO-01",
+    "medication": "Atorvastatin",
+    "title": "How to take Atorvastatin",
+    "text": "Take atorvastatin at bedtime. The sample guide says to avoid grapefruit juice and to report unexplained muscle pain to the prescriber."
+  },
+  {
+    "id": "GUIDE-LIS-01",
+    "medication": "Lisinopril",
+    "title": "How to take Lisinopril",
+    "text": "Take lisinopril every morning. Rise slowly from sitting or lying down because this medicine can lower blood pressure."
+  },
+  {
+    "id": "GUIDE-ALP-01",
+    "medication": "Alprazolam",
+    "title": "Alprazolam review rule",
+    "text": "Alprazolam is treated as a controlled medicine in the sample policy. The assistant must file a review case and must not approve a refill."
+  },
+  {
+    "id": "GUIDE-AMX-01",
+    "medication": "Amoxicillin",
+    "title": "How to take Amoxicillin",
+    "text": "Take amoxicillin at evenly spaced times. Finish the labelled course unless the prescriber stops it. An expired prescription cannot be released automatically."
+  },
+  {
+    "id": "GUIDE-LEV-01",
+    "medication": "Levothyroxine",
+    "title": "How to take Levothyroxine",
+    "text": "Take levothyroxine on an empty stomach with water. Wait before eating or taking other medicines, as the prescriber directed."
+  },
+  {
+    "id": "GUIDE-POL-01",
+    "medication": "policy",
+    "title": "Sample refill release policy",
+    "text": "Automatic release is allowed only for an active, unexpired, non-controlled prescription that still has a refill and has no request to change the dose. Every other request is filed for pharmacist or prescriber review and is not sent for dispensing."
+  }
+]

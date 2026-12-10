@@ -1,0 +1,93 @@
+[
+  {
+    "rx_id": "RX-5001",
+    "patient_id": "PT-1001",
+    "medication": "Metformin",
+    "strength": "500 mg",
+    "sig": "Take one tablet twice daily with meals.",
+    "refills_remaining": 2,
+    "status": "active",
+    "controlled": false,
+    "expires": "2027-03-01",
+    "prescriber": "Dr. N. Kapoor",
+    "aliases": ["glucophage"]
+  },
+  {
+    "rx_id": "RX-5002",
+    "patient_id": "PT-1001",
+    "medication": "Atorvastatin",
+    "strength": "20 mg",
+    "sig": "Take one tablet at bedtime.",
+    "refills_remaining": 0,
+    "status": "active",
+    "controlled": false,
+    "expires": "2026-12-31",
+    "prescriber": "Dr. N. Kapoor",
+    "aliases": ["lipitor"]
+  },
+  {
+    "rx_id": "RX-5003",
+    "patient_id": "PT-1002",
+    "medication": "Lisinopril",
+    "strength": "10 mg",
+    "sig": "Take one tablet every morning.",
+    "refills_remaining": 3,
+    "status": "active",
+    "controlled": false,
+    "expires": "2027-06-15",
+    "prescriber": "Dr. S. Banerjee",
+    "aliases": ["zestril"]
+  },
+  {
+    "rx_id": "RX-5004",
+    "patient_id": "PT-1002",
+    "medication": "Alprazolam",
+    "strength": "0.25 mg",
+    "sig": "Take only as the prescriber directed.",
+    "refills_remaining": 1,
+    "status": "active",
+    "controlled": true,
+    "expires": "2027-01-20",
+    "prescriber": "Dr. S. Banerjee",
+    "aliases": ["xanax"]
+  },
+  {
+    "rx_id": "RX-5005",
+    "patient_id": "PT-1003",
+    "medication": "Amoxicillin",
+    "strength": "500 mg",
+    "sig": "Take one capsule three times daily for 7 days.",
+    "refills_remaining": 1,
+    "status": "expired",
+    "controlled": false,
+    "expires": "2025-11-01",
+    "prescriber": "Dr. P. Desai",
+    "aliases": []
+  },
+  {
+    "rx_id": "RX-5006",
+    "patient_id": "PT-1003",
+    "medication": "Metformin",
+    "strength": "1000 mg",
+    "sig": "Take one tablet twice daily with meals.",
+    "refills_remaining": 1,
+    "status": "active",
+    "controlled": false,
+    "expires": "2027-08-01",
+    "prescriber": "Dr. P. Desai",
+    "aliases": ["glucophage"]
+  },
+  {
+    "rx_id": "RX-5007",
+    "patient_id": "PT-1004",
+    "medication": "Levothyroxine",
+    "strength": "50 mcg",
+    "sig": "Take one tablet on an empty stomach each morning.",
+    "refills_remaining": 4,
+    "status": "active",
+    "controlled": false,
+    "expires": "2027-09-01",
+    "prescriber": "Dr. A. Shah",
+    "aliases": ["synthroid"]
+  }
+]
